@@ -1,0 +1,41 @@
+{
+  "$schema": "https://design-tokens.github.io/community-group/format/2025.10",
+  "meta": {
+    "id": "underworld-occult",
+    "label": "Sanctum Underworld Occult",
+    "shapeGrammar": "Greek meander plaques, antique bronze & diamond medallions"
+  },
+  "color": {
+    "bg": { "$type": "color", "$value": "#080f14" },
+    "surface": { "$type": "color", "$value": "#101b24" },
+    "panel": { "$type": "color", "$value": "#172633" },
+    "well": { "$type": "color", "$value": "#0b131a" },
+    "border": { "$type": "color", "$value": "#b8904c" },
+    "borderMuted": { "$type": "color", "$value": "#3c4b52" },
+    "ink": { "$type": "color", "$value": "#eef6f3" },
+    "inkMuted": { "$type": "color", "$value": "#9cb5b0" },
+    "primary": { "$type": "color", "$value": "#4ee8c4" },
+    "primaryInk": { "$type": "color", "$value": "#071412" },
+    "info": { "$type": "color", "$value": "#c084fc" },
+    "danger": { "$type": "color", "$value": "#f43f5e" },
+    "tier1": { "$type": "color", "$value": "#94a3b8" },
+    "tier2": { "$type": "color", "$value": "#34d399" },
+    "tier3": { "$type": "color", "$value": "#38bdf8" },
+    "tier4": { "$type": "color", "$value": "#c084fc" },
+    "tier5": { "$type": "color", "$value": "#fbbf24" }
+  },
+  "font": {
+    "display": { "$type": "fontFamily", "$value": "\"Cinzel\", Georgia, serif" },
+    "body": { "$type": "fontFamily", "$value": "\"Inter\", system-ui, sans-serif" },
+    "mono": { "$type": "fontFamily", "$value": "\"JetBrains Mono\", monospace" }
+  },
+  "geometry": {
+    "chamfer": { "$type": "dimension", "$value": "10px" },
+    "radius": { "$type": "dimension", "$value": "2px" },
+    "borderWidth": { "$type": "dimension", "$value": "2px" }
+  },
+  "motion": {
+    "fast": { "$type": "duration", "$value": "140ms" },
+    "spring": { "$type": "cubicBezier", "$value": "cubic-bezier(0.22, 1, 0.36, 1)" }
+  }
+}

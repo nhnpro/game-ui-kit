@@ -1,0 +1,41 @@
+{
+  "$schema": "https://design-tokens.github.io/community-group/format/2025.10",
+  "meta": {
+    "id": "hextech-brass",
+    "label": "Hextech Brass & Slate",
+    "shapeGrammar": "Bevelled brass moldings & hexagonal medallions"
+  },
+  "color": {
+    "bg": { "$type": "color", "$value": "#050c16" },
+    "surface": { "$type": "color", "$value": "#0a1828" },
+    "panel": { "$type": "color", "$value": "#112438" },
+    "well": { "$type": "color", "$value": "#07111e" },
+    "border": { "$type": "color", "$value": "#c8aa6e" },
+    "borderMuted": { "$type": "color", "$value": "#4a4638" },
+    "ink": { "$type": "color", "$value": "#f0e6d2" },
+    "inkMuted": { "$type": "color", "$value": "#9eb4c6" },
+    "primary": { "$type": "color", "$value": "#c8aa6e" },
+    "primaryInk": { "$type": "color", "$value": "#06101c" },
+    "info": { "$type": "color", "$value": "#0ac8b9" },
+    "danger": { "$type": "color", "$value": "#e84057" },
+    "tier1": { "$type": "color", "$value": "#94a3b8" },
+    "tier2": { "$type": "color", "$value": "#10b981" },
+    "tier3": { "$type": "color", "$value": "#38bdf8" },
+    "tier4": { "$type": "color", "$value": "#d946ef" },
+    "tier5": { "$type": "color", "$value": "#f59e0b" }
+  },
+  "font": {
+    "display": { "$type": "fontFamily", "$value": "\"Cinzel\", \"Palatino Linotype\", Georgia, serif" },
+    "body": { "$type": "fontFamily", "$value": "\"Inter\", system-ui, -apple-system, sans-serif" },
+    "mono": { "$type": "fontFamily", "$value": "\"JetBrains Mono\", \"DejaVu Sans Mono\", monospace" }
+  },
+  "geometry": {
+    "chamfer": { "$type": "dimension", "$value": "8px" },
+    "radius": { "$type": "dimension", "$value": "2px" },
+    "borderWidth": { "$type": "dimension", "$value": "2px" }
+  },
+  "motion": {
+    "fast": { "$type": "duration", "$value": "140ms" },
+    "spring": { "$type": "cubicBezier", "$value": "cubic-bezier(0.22, 1, 0.36, 1)" }
+  }
+}

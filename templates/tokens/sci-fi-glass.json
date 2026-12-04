@@ -1,0 +1,41 @@
+{
+  "$schema": "https://design-tokens.github.io/community-group/format/2025.10",
+  "meta": {
+    "id": "sci-fi-glass",
+    "label": "Sci-Fi Titanium & Holo",
+    "shapeGrammar": "Chamfered titanium shells & holographic cyan telemetry"
+  },
+  "color": {
+    "bg": { "$type": "color", "$value": "#070c16" },
+    "surface": { "$type": "color", "$value": "#0f1829" },
+    "panel": { "$type": "color", "$value": "#16233b" },
+    "well": { "$type": "color", "$value": "#09101d" },
+    "border": { "$type": "color", "$value": "#38bdf8" },
+    "borderMuted": { "$type": "color", "$value": "#2d4566" },
+    "ink": { "$type": "color", "$value": "#f1f5f9" },
+    "inkMuted": { "$type": "color", "$value": "#94a9c4" },
+    "primary": { "$type": "color", "$value": "#38bdf8" },
+    "primaryInk": { "$type": "color", "$value": "#05101d" },
+    "info": { "$type": "color", "$value": "#fbbf24" },
+    "danger": { "$type": "color", "$value": "#ef4444" },
+    "tier1": { "$type": "color", "$value": "#94a3b8" },
+    "tier2": { "$type": "color", "$value": "#22c55e" },
+    "tier3": { "$type": "color", "$value": "#38bdf8" },
+    "tier4": { "$type": "color", "$value": "#818cf8" },
+    "tier5": { "$type": "color", "$value": "#f59e0b" }
+  },
+  "font": {
+    "display": { "$type": "fontFamily", "$value": "\"Chakra Petch\", \"Rajdhani\", sans-serif" },
+    "body": { "$type": "fontFamily", "$value": "\"Inter\", system-ui, sans-serif" },
+    "mono": { "$type": "fontFamily", "$value": "\"JetBrains Mono\", monospace" }
+  },
+  "geometry": {
+    "chamfer": { "$type": "dimension", "$value": "9px" },
+    "radius": { "$type": "dimension", "$value": "2px" },
+    "borderWidth": { "$type": "dimension", "$value": "2px" }
+  },
+  "motion": {
+    "fast": { "$type": "duration", "$value": "120ms" },
+    "spring": { "$type": "cubicBezier", "$value": "cubic-bezier(0.22, 1, 0.36, 1)" }
+  }
+}

@@ -1,0 +1,53 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://nhnpro.github.io/game-ui-kit/schemas/kit_manifest.schema.json",
+  "title": "Game UI Kit Manifest",
+  "description": "Machine-checkable manifest describing a game's local component library (tokens, 10 base primitives, genre organisms, and interactive gym).",
+  "type": "object",
+  "required": ["schemaVersion", "gameName", "theme", "genre", "tokensFile", "primitives", "organisms", "gymFile"],
+  "properties": {
+    "schemaVersion": { "type": "string", "const": "1.0.0" },
+    "gameName": { "type": "string", "minLength": 1 },
+    "theme": {
+      "type": "string",
+      "enum": ["cyberpunk-noir", "hextech-brass", "dark-fantasy", "underworld-occult", "sci-fi-glass", "arcade-chunky"]
+    },
+    "genre": {
+      "type": "string",
+      "enum": ["cyberpunk-rpg", "auto-battler", "action-rpg", "roguelike", "card-battler", "shooter", "universal"]
+    },
+    "tokensFile": { "type": "string" },
+    "cssTokensFile": { "type": "string" },
+    "primitives": {
+      "type": "array",
+      "minItems": 10,
+      "items": {
+        "type": "object",
+        "required": ["tag", "name", "variants", "states"],
+        "properties": {
+          "tag": { "type": "string", "pattern": "^gp-[a-z0-9-]+$" },
+          "name": { "type": "string" },
+          "variants": { "type": "array", "items": { "type": "string" } },
+          "states": { "type": "array", "items": { "type": "string" } }
+        }
+      }
+    },
+    "organisms": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["tag", "name", "composedFrom"],
+        "properties": {
+          "tag": { "type": "string", "pattern": "^gp-[a-z0-9-]+$" },
+          "name": { "type": "string" },
+          "composedFrom": { "type": "array", "items": { "type": "string" } }
+        }
+      }
+    },
+    "gymFile": { "type": "string" },
+    "engineExports": {
+      "type": "array",
+      "items": { "type": "string" }
+    }
+  }
+}

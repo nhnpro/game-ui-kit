@@ -1,0 +1,41 @@
+{
+  "$schema": "https://design-tokens.github.io/community-group/format/2025.10",
+  "meta": {
+    "id": "dark-fantasy",
+    "label": "Ironcrown Dark Fantasy",
+    "shapeGrammar": "Hammered gold clasps, carved stone shields & gothic bevels"
+  },
+  "color": {
+    "bg": { "$type": "color", "$value": "#0e0c0a" },
+    "surface": { "$type": "color", "$value": "#1b1613" },
+    "panel": { "$type": "color", "$value": "#261f1a" },
+    "well": { "$type": "color", "$value": "#120f0c" },
+    "border": { "$type": "color", "$value": "#c8963e" },
+    "borderMuted": { "$type": "color", "$value": "#544332" },
+    "ink": { "$type": "color", "$value": "#f5efe6" },
+    "inkMuted": { "$type": "color", "$value": "#b8a895" },
+    "primary": { "$type": "color", "$value": "#e2a83c" },
+    "primaryInk": { "$type": "color", "$value": "#120d08" },
+    "info": { "$type": "color", "$value": "#60a5fa" },
+    "danger": { "$type": "color", "$value": "#dc2626" },
+    "tier1": { "$type": "color", "$value": "#9ca3af" },
+    "tier2": { "$type": "color", "$value": "#22c55e" },
+    "tier3": { "$type": "color", "$value": "#3b82f6" },
+    "tier4": { "$type": "color", "$value": "#a855f7" },
+    "tier5": { "$type": "color", "$value": "#f59e0b" }
+  },
+  "font": {
+    "display": { "$type": "fontFamily", "$value": "\"Cinzel\", Georgia, serif" },
+    "body": { "$type": "fontFamily", "$value": "\"Inter\", system-ui, sans-serif" },
+    "mono": { "$type": "fontFamily", "$value": "\"JetBrains Mono\", monospace" }
+  },
+  "geometry": {
+    "chamfer": { "$type": "dimension", "$value": "6px" },
+    "radius": { "$type": "dimension", "$value": "3px" },
+    "borderWidth": { "$type": "dimension", "$value": "2px" }
+  },
+  "motion": {
+    "fast": { "$type": "duration", "$value": "150ms" },
+    "spring": { "$type": "cubicBezier", "$value": "cubic-bezier(0.22, 1, 0.36, 1)" }
+  }
+}

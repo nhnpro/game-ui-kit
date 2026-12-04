@@ -1,0 +1,41 @@
+{
+  "$schema": "https://design-tokens.github.io/community-group/format/2025.10",
+  "meta": {
+    "id": "cyberpunk-noir",
+    "label": "Cyberpunk 2077 Noir",
+    "shapeGrammar": "45-degree chamfered brackets & angled Kiroshi optics"
+  },
+  "color": {
+    "bg": { "$type": "color", "$value": "#080408" },
+    "surface": { "$type": "color", "$value": "#14060c" },
+    "panel": { "$type": "color", "$value": "#1c0913" },
+    "well": { "$type": "color", "$value": "#0c0409" },
+    "border": { "$type": "color", "$value": "#f53b49" },
+    "borderMuted": { "$type": "color", "$value": "#6b192a" },
+    "ink": { "$type": "color", "$value": "#f8fafc" },
+    "inkMuted": { "$type": "color", "$value": "#a79aa4" },
+    "primary": { "$type": "color", "$value": "#fcee0a" },
+    "primaryInk": { "$type": "color", "$value": "#080509" },
+    "info": { "$type": "color", "$value": "#55ead4" },
+    "danger": { "$type": "color", "$value": "#f53b49" },
+    "tier1": { "$type": "color", "$value": "#94a3b8" },
+    "tier2": { "$type": "color", "$value": "#22c55e" },
+    "tier3": { "$type": "color", "$value": "#38bdf8" },
+    "tier4": { "$type": "color", "$value": "#c084fc" },
+    "tier5": { "$type": "color", "$value": "#ff7a2f" }
+  },
+  "font": {
+    "display": { "$type": "fontFamily", "$value": "\"Rajdhani\", \"Chakra Petch\", system-ui, sans-serif" },
+    "body": { "$type": "fontFamily", "$value": "\"Inter\", system-ui, -apple-system, sans-serif" },
+    "mono": { "$type": "fontFamily", "$value": "\"JetBrains Mono\", \"DejaVu Sans Mono\", monospace" }
+  },
+  "geometry": {
+    "chamfer": { "$type": "dimension", "$value": "10px" },
+    "radius": { "$type": "dimension", "$value": "2px" },
+    "borderWidth": { "$type": "dimension", "$value": "2px" }
+  },
+  "motion": {
+    "fast": { "$type": "duration", "$value": "120ms" },
+    "spring": { "$type": "cubicBezier", "$value": "cubic-bezier(0.22, 1, 0.36, 1)" }
+  }
+}
